@@ -17,8 +17,7 @@ Built on the [pcrecomp](https://github.com/sp00nznet/pcrecomp) toolchain
 ## Getting Started
 
 You need **your own copy of AmazingMIDI 1.70**: the installer `azmid170.exe`
-(freeware; the Internet Archive's Tucows collection has it, item
-`tucows_327319_AmazingMIDI`). Run it, and use the folder it installs to (by
+(freeware). Run it, and use the folder it installs to (by
 default `C:\Program Files (x86)\AmazingMIDI`). Nothing of AmazingMIDI is in
 this repository or downloaded for you; everything is built on your machine
 from your copy. There is no installer release yet.
